@@ -1,16 +1,21 @@
-## Hi there 👋
+## Sandro Vardosanidze
 
-<!--
-**AlexRose7/AlexRose7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer (Node.js) with a DevOps bias. Based in Tbilisi, Georgia.
 
-Here are some ideas to get you started:
+I build APIs and the infrastructure they run on — from the Express handler
+down to the Ansible playbook that provisions the server.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work with
+
+- **Backend** — JavaScript, TypeScript, Node.js, Express, PostgreSQL, REST, Socket.io
+- **Infrastructure** — Docker, Docker Compose, Ansible, GitHub Actions, Nginx, Debian
+- **Observability** — Prometheus, Grafana
+- **Testing** — Jest, API and integration testing
+- **Learning now** — Go, and automated testing in Go
+
+### Currently
+
+Freelance backend and infrastructure work.
+Open to remote roles and to positions in Tbilisi.
+
+[LinkedIn](https://linkedin.com/in/sandro-vardosanidze-6174b1358) ·

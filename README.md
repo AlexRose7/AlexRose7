@@ -1,31 +1,44 @@
 # Hi, I'm Sandro
 
-## Backend Developer · Node.js & DevOps
+## DevOps Engineer · Infrastructure for Node.js services
 
-I build APIs and the infrastructure they run on — from the Express handler
-down to the Ansible playbook that provisions the server. Three years with
-JavaScript, and I got into infrastructure because I got tired of "works on
-my machine."
+I automate the path from a repository to a running service: containers, provisioning playbooks,
+CI/CD and the monitoring that tells you it actually works. I came to infrastructure from three years
+of backend development, so I read the applications I deploy — the stack traces, the connection
+pools, the health endpoints — rather than treating them as black boxes.
 
-- Based in Tbilisi, Georgia
-- Currently doing freelance backend and infrastructure work
-- Learning Go and automated testing with it
-- Open to remote roles and to positions in Tbilisi
+- Based in Tbilisi, Georgia — open to remote roles and to positions here
+- Learning Go, with a focus on testing
 - Reach me on [LinkedIn](https://linkedin.com/in/sandro-vardosanidze-6174b1358)
 
 ### What I work with
 
-- **Backend** — JavaScript, TypeScript, Node.js, Express, PostgreSQL, REST, Socket.io
-- **Infrastructure** — Docker, Docker Compose, Ansible, GitHub Actions, Nginx, Debian
-- **Observability** — Prometheus, Grafana
-- **Testing** — Jest, API and integration testing
+- **Containers** — Docker, Docker Compose, multi-service topologies, health-gated startup
+- **Provisioning & config** — Ansible, Debian, Nginx, shell
+- **CI/CD** — GitHub Actions: build gates, matrix jobs, branch-scoped deploy stages
+- **Observability** — Prometheus, node-exporter, Grafana
+- **Backend** — Node.js, Express, TypeScript, PostgreSQL, REST, Socket.IO
 
 ### Selected work
 
-**[clinic-project](https://github.com/AlexRose7/clinic-project)** — web application for a
-medical clinic, built as a diploma project. I owned the infrastructure end: containerised
-the stack with Docker Compose, wrote Ansible playbooks that provision a Debian VM from
-scratch, set up CI/CD on GitHub Actions, and ran Prometheus + Grafana on top of it.
+**[clinic-project](https://github.com/AlexRose7/clinic-project)** — appointment management web app
+built by a three-person team; I owned the infrastructure end.
 
-**[markdown-editor](https://github.com/AlexRose7/markdown-editor)** — real-time
-collaborative Markdown editor. Node.js, Express, Socket.io.
+- Seven services under Docker Compose, with `pg_isready` health gating so the API never boots
+  against a database that isn't accepting connections
+- An Ansible playbook that takes a bare Debian VM to a running stack in one command: installs Docker
+  with the architecture resolved at runtime, ships the project, creates `.env` without clobbering an
+  existing one, then polls `/health` and fails the run if the app never comes up
+- GitHub Actions pipeline with the Ansible syntax check gated behind both application builds and
+  scoped to `main`
+- Prometheus, node-exporter and Grafana wired in, with dashboards persisted across restarts
+
+**[family-budget](https://github.com/AlexRose7/family-budget)** — Electron desktop app on
+PostgreSQL. Transactional writes across two tables with rollback, idempotent CSV import, monthly
+spending reports per person and by category.
+
+**[markdown-editor](https://github.com/AlexRose7/markdown-editor)** — Markdown editor with a live
+preview that stays in sync across every connected client. Node.js, Express, Socket.IO.
+
+**[weather-app](https://github.com/AlexRose7/weather-app)** — weather client in vanilla JavaScript,
+structured by hand into separate API, rendering, storage and orchestration modules.
